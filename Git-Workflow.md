@@ -4,7 +4,7 @@ Branches|Description
 :---|---:
 **master**|Stable branch
 **develop**|Unstable but reliable to some extent
-**fix/ or feature/**|Temporary branches. Very unstable and Unreliable
+**fix/ or feature/ or any-other-branch**|Temporary branches. Very unstable and Unreliable
 
 <div align="right"><kbd><a href="#branch-description">⮬ back to top</a></kbd></div>
 
